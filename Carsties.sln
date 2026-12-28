@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{1F010A36-FD6D-479A-B43D-8AC698F87812}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuctionService", "AuctionService\AuctionService.csproj", "{0C3C0DB9-AE0E-497D-8720-4CDEE57212D3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SolutionItems", "SolutionItems", "{EECC255B-B06D-4D04-8426-17B8D9F21032}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0C3C0DB9-AE0E-497D-8720-4CDEE57212D3} = {1F010A36-FD6D-479A-B43D-8AC698F87812}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0C3C0DB9-AE0E-497D-8720-4CDEE57212D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C3C0DB9-AE0E-497D-8720-4CDEE57212D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C3C0DB9-AE0E-497D-8720-4CDEE57212D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C3C0DB9-AE0E-497D-8720-4CDEE57212D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
